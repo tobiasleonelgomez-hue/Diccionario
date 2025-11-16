@@ -1,0 +1,8 @@
+Codigo, prueba, memoria, puntero. 
+El complejo codigo era analizado constantemente. 
+La exhaustiva prueba tras prueba metodica, la prueba finalmente demuestra la solida logica.
+La veloz memoria dinamica y la correcta prueba son vitales.
+La prueba unitaria asegura la calidad del codigo. El puntero nulo evita el grave error. 
+El codigo limpio facilita el mantenimiento. La prueba exitosa confirma el buen funcionamiento. 
+El puntero apunta a la memoria correcta. El codigo debe pasar toda prueba. La memoria y el puntero trabajan juntos.
+La palabra PRUEBA aparece evidentemente como la mas repetida, seguida de CODIGO, MEMORIA y PUNTERO, que son fundamentales en el sistema.

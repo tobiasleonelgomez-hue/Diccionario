@@ -1,0 +1,148 @@
+# depslib dependency file v1.0
+1749478711 source:c:\users\fafuh\documents\tp_algoritmos\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1749478711 c:\users\fafuh\documents\tp_algoritmos\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1749478764 source:c:\users\fafuh\documents\tp_algoritmos\proctextos\main.c
+	"Header_texto.h"
+
+1749477853 c:\users\fafuh\documents\tp_algoritmos\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1749478464 source:c:\users\fafuh\documents\tp_algoritmos\proctextos\source_texto.c
+	"Header_texto.h"
+
+1750710550 source:c:\users\fafuh\downloads\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1750710550 c:\users\fafuh\downloads\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1750710550 source:c:\users\fafuh\downloads\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\main.c
+	"Header_texto.h"
+
+1750710550 c:\users\fafuh\downloads\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1750710550 source:c:\users\fafuh\downloads\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\source_texto.c
+	"Header_texto.h"
+
+1751138261 source:c:\users\fafuh\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1751063392 c:\users\fafuh\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1751159039 source:c:\users\fafuh\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\main.c
+	"Header_texto.h"
+
+1751159039 c:\users\fafuh\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1751159039 source:c:\users\fafuh\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\source_texto.c
+	"Header_texto.h"
+
+1751138261 source:c:\users\fatry\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1751159185 c:\users\fatry\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1751854070 source:c:\users\fatry\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\source_texto.c
+	"Header_texto.h"
+
+1751854065 c:\users\fatry\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1751854099 source:c:\users\fatry\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\main.c
+	"Header_texto.h"
+
+1761226671 source:c:\users\usuario\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1761142725 c:\users\usuario\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1761226671 source:c:\users\usuario\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\main.c
+	"Header_texto.h"
+
+1761225176 c:\users\usuario\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1761226715 source:c:\users\usuario\desktop\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi_1\tp_ayed_1c2025_01_1900_avila_sansone_leopaldi\proctextos\source_texto.c
+	"Header_texto.h"
+
+1761401033 source:e:\downloads\cambios tp\tp_ayed_2c2025\proctextos\main.c
+	"Header_texto.h"
+
+1761225176 e:\downloads\cambios tp\tp_ayed_2c2025\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1761399698 e:\downloads\cambios tp\tp_ayed_2c2025\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1761401399 source:e:\downloads\cambios tp\tp_ayed_2c2025\proctextos\source_texto.c
+	"Header_texto.h"
+
+1761399728 source:e:\downloads\cambios tp\tp_ayed_2c2025\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1763158541 source:c:\users\usuario\desktop\cambios tp_2\tp_ayed_2c2025\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1763157839 c:\users\usuario\desktop\cambios tp_2\tp_ayed_2c2025\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1763159347 source:c:\users\usuario\desktop\cambios tp_2\tp_ayed_2c2025\proctextos\main.c
+	"Header_texto.h"
+
+1763158286 c:\users\usuario\desktop\cambios tp_2\tp_ayed_2c2025\proctextos\header_texto.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	"../T_DICCIONARIO/Header_diccionario.h"
+
+1763159347 source:c:\users\usuario\desktop\cambios tp_2\tp_ayed_2c2025\proctextos\source_texto.c
+	"Header_texto.h"
+

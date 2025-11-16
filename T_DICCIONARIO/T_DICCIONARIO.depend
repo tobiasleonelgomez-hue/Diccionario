@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1749265722 source:c:\users\fafuh\documents\tp_algoritmos\t_diccionario\main.c
+	"Header_diccionario.h"
+
+1749266229 c:\users\fafuh\documents\tp_algoritmos\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1749266233 source:c:\users\fafuh\documents\tp_algoritmos\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1761399072 source:e:\downloads\cambios tp\tp_ayed_2c2025\t_diccionario\source_diccionario.c
+	"Header_diccionario.h"
+
+1761399698 e:\downloads\cambios tp\tp_ayed_2c2025\t_diccionario\header_diccionario.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1761399698 source:e:\downloads\cambios tp\tp_ayed_2c2025\t_diccionario\main.c
+	"Header_diccionario.h"
+
